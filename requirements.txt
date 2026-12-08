@@ -1,0 +1,13 @@
+# Reproducible Python dependencies for Desktop (macOS/Windows) and Cloud Sandboxes
+# Install with:
+#   python3 -m pip install -r requirements.txt   (macOS / Linux / Cloud)
+#   py -3 -m pip install -r requirements.txt      (Windows, or use your Python 3.x path)
+#
+# Required environment variable for Gemini API / LangExtract:
+#   GEMINI_API_KEY=<your-api-key>
+
+# Google's structured text extraction library with source grounding
+langextract
+
+# Official current Gemini Python SDK (replaces legacy google-generativeai)
+google-genai
